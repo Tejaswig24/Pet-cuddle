@@ -1,0 +1,17 @@
+# Uploaded pet photos (private user data). Keep the site's own images.
+images/*
+!images/logo.svg
+!images/dog.svg
+!images/cat.svg
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs, archives, secrets
+*.log
+*.zip
+.env
+config.php
